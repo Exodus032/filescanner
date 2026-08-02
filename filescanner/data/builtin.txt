@@ -1,0 +1,14 @@
+# filescanner built-in signatures
+#
+# Seeded into every new database so the tool detects something out of the box
+# without a 40 MB feed download.
+#
+# These are the hashes of the EICAR anti-malware test file, a harmless 68-byte
+# ASCII string published by EICAR so that scanners can be verified safely.
+# See https://www.eicar.org/download-anti-malware-testfile/
+#
+# format: <hex hash>,<label>
+
+44d88612fea8a8f36de82e1278abb02f,EICAR-Test-File
+3395856ce81f2b7382dee72602f798b642f14140,EICAR-Test-File
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,EICAR-Test-File
